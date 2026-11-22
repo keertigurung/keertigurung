@@ -1,6 +1,6 @@
 # Hi, I'm Keerti Gurung 👋
 
-### Data Analyst | SQL • Python • Power BI
+### Data Analyst | Excel • SQL • Python • Power BI
 
 I'm a Computer Engineering graduate building hands-on experience in data analysis through practical projects.
 
@@ -9,8 +9,9 @@ I use **SQL, Python, and Power BI** to clean, analyze, and visualize data and tu
 ### 🛠️ Skills
 
 * **SQL & Databases:** SQL, PostgreSQL, Joins, CTEs, Subqueries, Aggregations, Window Functions
-* **Python:** Pandas, Matplotlib, Data Cleaning, Exploratory Data Analysis
+* **Python:** Pandas, Matplotlib, Jupyter Notebook, Data Cleaning, Exploratory Data Analysis
 * **Power BI:** Power Query, DAX, Data Modeling, Dashboards, KPI Reporting
+* **Excel:** Pivot Tables, XLOOKUP/VLOOKUP, Data Cleaning, Conditional Formatting
 
 ### 📊 Featured Projects
 
@@ -26,9 +27,8 @@ Analyzed sales performance, product and category profitability, returns, and can
 
 Analyzed observed churn patterns across customer characteristics, service engagement, tenure stages and contract types using Python, PostgreSQL, and Power BI.
 
-📫 **Email:** keerti.gurung.data@gmail.com
-
-
+📫 Email: keerti.gurung.data@gmail.com  
+💼 LinkedIn: <https://www.linkedin.com/in/keerti-gurung> 
 
 <!--
 **keertigurung/keertigurung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
