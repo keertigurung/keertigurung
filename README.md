@@ -1,6 +1,6 @@
 # Hi, I'm Keerti Gurung 👋
 
-### Data Analyst | Excel • SQL • Python • Power BI
+### Data & MIS Analyst | Excel • SQL • Python • Power BI
 
 I'm a Computer Engineering graduate building hands-on experience in data analysis through practical projects.
 
