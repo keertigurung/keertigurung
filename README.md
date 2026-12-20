@@ -8,20 +8,25 @@ I use **SQL, Python, and Power BI** to clean, analyze, and visualize data and tu
 
 ### 🛠️ Skills
 
+* **Excel:** Pivot Tables, XLOOKUP/VLOOKUP, Data Cleaning, Conditional Formatting
 * **SQL & Databases:** SQL, PostgreSQL, Joins, CTEs, Subqueries, Aggregations, Window Functions
 * **Python:** Pandas, Matplotlib, Jupyter Notebook, Data Cleaning, Exploratory Data Analysis
 * **Power BI:** Power Query, DAX, Data Modeling, Dashboards, KPI Reporting
-* **Excel:** Pivot Tables, XLOOKUP/VLOOKUP, Data Cleaning, Conditional Formatting
+
 
 ### 📊 Featured Projects
 
-**RFM Customer Retention Strategy**
+**Sales Performance and Order Analytics Dashboard**
 
-Used RFM analysis to segment customers, evaluate revenue contribution and churn risk, and identify retention opportunities using Python, PostgreSQL, and Power BI.
+ETL pipeline + interactive MIS dashboard built in Excel & Power Query, transforming a messy 3,500-row retail dataset into an executive-ready reporting tool with 5 slicers.
 
 **Wayfair E-commerce Sales & Profitability Analysis**
 
 Analyzed sales performance, product and category profitability, returns, and cancellations using Python, PostgreSQL, and Power BI.
+
+**RFM Customer Retention Strategy**
+
+Used RFM analysis to segment customers, evaluate revenue contribution and churn risk, and identify retention opportunities using Python, PostgreSQL, and Power BI.
 
 **Telco Customer Churn & Service Analysis**
 
